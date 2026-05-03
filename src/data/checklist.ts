@@ -1,0 +1,88 @@
+import type { ChecklistItem } from '../types';
+
+export const checklistItems: ChecklistItem[] = [
+  {
+    id: 'reg-1',
+    title: 'Check Voter Registration',
+    description: 'Verify you are registered on the electoral roll at electoralsearch.eci.gov.in',
+    category: 'registration',
+    priority: 'high',
+  },
+  {
+    id: 'reg-2',
+    title: 'Register if Not Enrolled',
+    description: 'Fill Form 6 online at nvsp.in or visit your BLO/ERO office to register',
+    category: 'registration',
+    priority: 'high',
+  },
+  {
+    id: 'reg-3',
+    title: 'Update Address if Moved',
+    description: 'Fill Form 8 to update your address if you have moved within the same constituency',
+    category: 'registration',
+    priority: 'medium',
+  },
+  {
+    id: 'doc-1',
+    title: 'Get Voter ID (EPIC)',
+    description: 'Apply for your Electoral Photo Identity Card online or at your ERO office',
+    category: 'documents',
+    priority: 'high',
+  },
+  {
+    id: 'doc-2',
+    title: 'Prepare Alternative ID',
+    description: 'Keep Aadhaar, passport, or driving license ready as backup identification',
+    category: 'documents',
+    priority: 'medium',
+  },
+  {
+    id: 'doc-3',
+    title: 'Download Voter Slip',
+    description: 'Download your voter information slip from the ECI website or app',
+    category: 'documents',
+    priority: 'medium',
+  },
+  {
+    id: 'know-1',
+    title: 'Know Your Constituency',
+    description: 'Find out which constituency you belong to and who your candidates are',
+    category: 'knowledge',
+    priority: 'high',
+  },
+  {
+    id: 'know-2',
+    title: 'Research Candidates',
+    description: 'Review candidate affidavits for criminal records, assets, and qualifications',
+    category: 'knowledge',
+    priority: 'high',
+  },
+  {
+    id: 'know-3',
+    title: 'Understand Key Issues',
+    description: 'Research party manifestos and key election issues that matter to you',
+    category: 'knowledge',
+    priority: 'medium',
+  },
+  {
+    id: 'log-1',
+    title: 'Find Your Polling Station',
+    description: 'Locate your assigned polling station and plan your route',
+    category: 'logistics',
+    priority: 'high',
+  },
+  {
+    id: 'log-2',
+    title: 'Check Voting Date',
+    description: 'Note the exact date and time of voting for your constituency phase',
+    category: 'logistics',
+    priority: 'high',
+  },
+  {
+    id: 'log-3',
+    title: 'Plan Your Visit',
+    description: 'Plan to vote early in the day. Peak hours are usually 11 AM - 3 PM',
+    category: 'logistics',
+    priority: 'low',
+  },
+];

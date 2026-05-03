@@ -1,0 +1,68 @@
+import type { QuizQuestion } from '../types';
+
+export const quizQuestions: QuizQuestion[] = [
+  {
+    id: 'q1',
+    question: 'What is the minimum age to vote in India?',
+    options: ['16 years', '18 years', '21 years', '25 years'],
+    correctIndex: 1,
+    explanation: 'The 61st Constitutional Amendment Act (1988) lowered the voting age from 21 to 18 years. Any Indian citizen who is 18 or older on the qualifying date (January 1 of the election year) can register to vote.',
+    category: 'Basics',
+  },
+  {
+    id: 'q2',
+    question: 'What does EVM stand for?',
+    options: ['Electronic Voting Machine', 'Election Verification Method', 'Electronic Vote Monitor', 'Election Validation Module'],
+    correctIndex: 0,
+    explanation: 'EVM stands for Electronic Voting Machine. India has used EVMs since 1982, and they are now the standard voting method across all elections. Each EVM can record up to 2,000 votes.',
+    category: 'Technology',
+  },
+  {
+    id: 'q3',
+    question: 'What is VVPAT?',
+    options: ['Voter Verification Paper Audit Trail', 'Virtual Vote Processing And Tracking', 'Voter Validation Protocol And Testing', 'Verified Vote Paper Audit Trail'],
+    correctIndex: 0,
+    explanation: 'VVPAT (Voter Verifiable Paper Audit Trail) is a machine attached to EVMs that prints a paper slip showing the candidate name, symbol, and serial number. The slip is visible for 7 seconds before falling into a sealed box.',
+    category: 'Technology',
+  },
+  {
+    id: 'q4',
+    question: 'How many members are in the Lok Sabha?',
+    options: ['543 elected + 2 nominated = 545', '520 elected + 5 nominated = 525', '500 elected + 10 nominated = 510', '530 elected + 15 nominated = 545'],
+    correctIndex: 0,
+    explanation: 'The Lok Sabha has 543 elected members and 2 members nominated by the President from the Anglo-Indian community (though this provision was discontinued in 2020), totaling 545 seats. A party needs 272 seats for a majority.',
+    category: 'Basics',
+  },
+  {
+    id: 'q5',
+    question: 'What is NOTA?',
+    options: ['None Of The Above', 'No Option To Accept', 'National Online Ticketing Authority', 'New Order Transfer Application'],
+    correctIndex: 0,
+    explanation: 'NOTA (None Of The Above) was introduced in 2013 following a Supreme Court order. It gives voters the right to reject all candidates. However, even if NOTA gets the most votes, the second-placed candidate wins.',
+    category: 'Voting',
+  },
+  {
+    id: 'q6',
+    question: 'Who appoints the Chief Election Commissioner?',
+    options: ['The President of India', 'The Prime Minister', 'The Parliament', 'The Supreme Court'],
+    correctIndex: 0,
+    explanation: 'The Chief Election Commissioner is appointed by the President of India under Article 324 of the Constitution. However, the appointment is based on the advice of the Prime Minister and the Council of Ministers.',
+    category: 'Institutions',
+  },
+  {
+    id: 'q7',
+    question: 'What is the Model Code of Conduct?',
+    options: ['A set of guidelines for political parties during elections', 'A legal code for election officials', 'A voter behavior guideline', 'A technology standard for EVMs'],
+    correctIndex: 0,
+    explanation: 'The Model Code of Conduct (MCC) is a set of guidelines issued by the Election Commission that regulates the conduct of political parties and candidates during elections. It comes into effect the moment elections are announced.',
+    category: 'Process',
+  },
+  {
+    id: 'q8',
+    question: 'How long is the term of the Lok Sabha?',
+    options: ['5 years', '4 years', '6 years', '3 years'],
+    correctIndex: 0,
+    explanation: 'The Lok Sabha has a normal term of 5 years from the date of its first sitting. However, it can be dissolved earlier by the President on the advice of the Prime Minister. During an emergency, the term can be extended by Parliament for up to one year at a time.',
+    category: 'Basics',
+  },
+];
